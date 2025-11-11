@@ -1,0 +1,146 @@
+* {
+
+  margin: 0;
+  padding: 0;
+
+}
+
+
+.upper {
+
+  padding: 20px;
+
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: larger;
+}
+
+.upper ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.upper a {
+  color: white;
+  text-decoration: none;
+}
+
+.btn-top {
+  border-radius: 5px;
+  border: none;
+  padding: 5px;
+  font-size: small;
+}
+
+.Heros {
+  display: flex;
+  justify-content: space-evenly;
+  padding-top: 20px;
+
+
+}
+
+.heross {
+  font-size: 70px;
+  padding-top: 150px;
+}
+
+.herop {
+  font-size: 20px;
+}
+
+.inpu {
+  padding-top: 40px;
+  margin: 10px;
+  border-radius: 20px;
+}
+
+.uls {
+  display: flex;
+  justify-content: center;
+  padding-top: 300px;
+  align-items: center;
+  font-size: 30px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.News {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 100px;
+  /* har item ke beech 20px gap */
+  list-style: none;
+  /* bullets hata dega */
+}
+
+.after-times {
+  padding: 200px;
+  display: flex;
+  font-family: serif;
+  font-size: 20px;
+
+}
+
+.imagediv {
+  display: flex;
+  padding: 40px;
+  justify-content: center;
+  gap: 20px;
+
+}
+
+.home-credit {
+  display: flex;
+  padding: 170px;
+
+}
+
+.credit {
+
+
+  padding: 120px 120px;
+
+
+}
+
+/* review wala part */
+.jerry {
+
+  padding: 90px;
+  color: black;
+
+
+}
+
+.jerryul {
+  padding-top:100px;
+  font-style:italic;
+  display: flex;
+  gap:10px;
+  justify-content: space-around;
+  font-size: 16px;
+
+}
+/* ab footer  */
+.footerwala{
+  padding-top: 100px;
+  display: flex;
+  justify-content: space-evenly;
+
+  
+  
+}
+.copyright{
+  display: flex;
+  gap:20px;
+}
+.icons{
+  display: flex;
+  gap:20px;
+}
